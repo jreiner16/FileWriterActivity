@@ -71,4 +71,14 @@ public class MyFileWriter {
         }
     }
     // JOE REINER HELLO THIS IS NATHAN
+
+    public static void CreateDir(String name){
+        if(new File(name).exists()){
+            return;
+        }
+        else{
+            File dir = new File("Nathan's Directory");
+            dir.mkdir();
+        }
+    }
 }
